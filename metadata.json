@@ -1,0 +1,6 @@
+{
+  "name": "HOMIE",
+  "description": "Premium local music player with liquid glass aesthetic, background playback, and smart library management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

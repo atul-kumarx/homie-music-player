@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <cache-path
+        name="shared_apk"
+        path="shared_apk/" />
+    <cache-path
+        name="shared_audio"
+        path="shared_audio/" />
+    <cache-path
+        name="shared_manual"
+        path="shared_manual/" />
+    <files-path
+        name="demo_tracks"
+        path="demo_tracks/" />
+</paths>
